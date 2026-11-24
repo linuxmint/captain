@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-10-26 12:21+0000\n"
-"PO-Revision-Date: 2024-09-09 13:20+0000\n"
+"PO-Revision-Date: 2026-11-17 09:33+0000\n"
 "Last-Translator: Pjotr12345 <Unknown>\n"
 "Language-Team: Dutch <nl@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2026-11-16 12:01+0000\n"
-"X-Generator: Launchpad (build 72ba15af7e009b17d4aa1467977127ac8392a4de)\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:01+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
 
 #: data/captain.desktop.in:2
 msgid "Package Installer"
@@ -163,7 +163,7 @@ msgstr "Extra programmatuur installeren?"
 
 #: usr/share/captain/apt_url.ui:97
 msgid "Description"
-msgstr "Omschrijving"
+msgstr "Beschrijving"
 
 #: usr/share/captain/apt_url.ui:147
 msgid "_Install"
@@ -183,7 +183,7 @@ msgstr "De volgende pakketten moeten worden verwijderd:"
 
 #: usr/share/captain/deb_package.ui:175
 msgid "Opening the package"
-msgstr "Het pakket openen"
+msgstr "Het pakket openen..."
 
 #: usr/share/captain/deb_package.ui:227
 msgid "_Details"
