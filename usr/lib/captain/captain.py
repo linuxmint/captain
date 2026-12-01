@@ -1,8 +1,12 @@
 #!/usr/bin/python3
 
 import gi
+
+from gi.repository import GLib
+GLib.set_prgname("captain")
+
 gi.require_version('Gtk', '3.0')
-from gi.repository import Gtk, Gio, GLib, Gdk, GLib, Pango, GObject
+from gi.repository import Gtk, Gio, Gdk, Pango, GObject
 import gettext
 import locale
 import os
