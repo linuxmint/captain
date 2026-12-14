@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-10-26 12:21+0000\n"
-"PO-Revision-Date: 2025-11-29 20:14+0000\n"
+"PO-Revision-Date: 2026-11-27 19:42+0000\n"
 "Last-Translator: Quentin PAGÈS <Unknown>\n"
 "Language-Team: Occitan (post 1500) <oc@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:01+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:49+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 "Language: oc\n"
 
 #: data/captain.desktop.in:2
@@ -59,7 +59,7 @@ msgstr "Lo fichièr pòt èsser corromput o mancar d’autorizacions."
 
 #: usr/lib/captain/captain.py:179
 msgid "Control files"
-msgstr "Contrarotlar los fichièrs"
+msgstr "Fichièrs de contraròtle"
 
 #: usr/lib/captain/captain.py:183
 msgid "Data files"
@@ -67,7 +67,7 @@ msgstr "Fichièrs de donadas"
 
 #: usr/lib/captain/captain.py:190
 msgid "Error while reading the content"
-msgstr "Error d’escritura del contengut"
+msgstr "Error de lectura del contengut"
 
 #: usr/lib/captain/captain.py:195 usr/lib/captain/captain.py:220
 #: usr/lib/captain/captain.py:227 usr/lib/captain/captain.py:237
@@ -94,7 +94,7 @@ msgstr[1] "Requerís de modificacions dins %d autres paquets"
 
 #: usr/lib/captain/captain.py:254
 msgid "KB"
-msgstr "ko"
+msgstr "Ko"
 
 #: usr/lib/captain/captain.py:254
 msgid "MB"
@@ -115,15 +115,15 @@ msgstr "_Reïnstallar lo paquet"
 #: usr/lib/captain/captain.py:297
 msgid "It is safer and recommended to install from the repositories instead."
 msgstr ""
-"Es mai segur e recomandat d’installar a partir dels repertòris a la plaça."
+"Es mai segur e recomandat d’installar a partir dels depauses a la plaça."
 
 #: usr/lib/captain/captain.py:298
 msgid "This package is available in the repositories"
-msgstr "Aqueste paquet es disponible dins los repertòris"
+msgstr "Aqueste paquet es disponible dins los depauses"
 
 #: usr/lib/captain/captain.py:329
 msgid "Failed to install all dependencies"
-msgstr "Fracàs de l’installacion de las dependéncias"
+msgstr "Fracàs de l’installacion de totas las dependéncias"
 
 #: usr/lib/captain/captain.py:334 usr/share/captain/deb_package.ui:587
 #, python-format
@@ -132,7 +132,7 @@ msgstr "%s es ara installat."
 
 #: usr/lib/captain/captain.py:362
 msgid "The content could not be extracted"
-msgstr "Se podiá pas extraire lo contengut"
+msgstr "Lo contengut a pas pogut èsser extrach"
 
 #: usr/lib/captain/captain.py:479 usr/lib/captain/captain.py:482
 #: usr/lib/captain/captain.py:484 usr/lib/captain/captain.py:542
@@ -142,7 +142,7 @@ msgstr "Se podiá pas installar lo paquet « %s »"
 
 #: usr/lib/captain/captain.py:479
 msgid "It was not found in the repositories."
-msgstr "Pas trobat dins los repertòris."
+msgstr "Non trobat dins los depauses."
 
 #: usr/lib/captain/captain.py:482
 msgid "It is already installed."
@@ -155,11 +155,11 @@ msgstr "Es pas installable."
 #: usr/lib/captain/captain.py:503 usr/share/captain/apt_url.ui:50
 #, python-format
 msgid "Do you want to install '%s'?"
-msgstr "Volètz installar « %s » ?"
+msgstr "Volètz installar « %s » ?"
 
 #: usr/share/captain/apt_url.ui:8
 msgid "Install additional software?"
-msgstr "Installar de logicials suplementaris ?"
+msgstr "Installar de logicials suplementaris ?"
 
 #: usr/share/captain/apt_url.ui:97
 msgid "Description"
@@ -183,7 +183,7 @@ msgstr "Los paquets seguents devon èsser suprimits :"
 
 #: usr/share/captain/deb_package.ui:175
 msgid "Opening the package"
-msgstr "Dubertura del paquet"
+msgstr "Dobertura del paquet"
 
 #: usr/share/captain/deb_package.ui:227
 msgid "_Details"
