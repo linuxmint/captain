@@ -1,4 +1,4 @@
-project('captain', version : '1.1.8')
+project('captain', version : '1.1.9')
 
 i18n = import('i18n')
 
